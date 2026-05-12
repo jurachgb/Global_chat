@@ -1,0 +1,28 @@
+{% extends "layout.html" %}
+{% block content %}
+
+<div class="chat-container">
+    <div class="chat-messages" id="chat-messages">
+        {% for msg in messages %}
+            {% if msg[0] == session_name %}
+                <div class="message sent">
+                    <div class="message-bubble">{{ msg[1] }}</div>
+                    <div class="message-info">{{ msg[2] }}</div>
+                </div>
+            {% else %}
+                <div class="message received">
+                    <div class="message-name">{{ msg[0] }}</div>
+                    <div class="message-bubble">{{ msg[1] }}</div>
+                    <div class="message-info">{{ msg[2] }}</div>
+                </div>
+            {% endif %}
+        {% endfor %}
+    </div>
+
+    <form action="/text/{{ session['user_id'] }}" method="POST" class="chat-form">
+        <input type="text" name="text" class="chat-input" placeholder="Type a message..." autocomplete="off" maxlength="200">
+        <button type="submit" class="chat-send">Send</button>
+    </form>
+</div>
+
+{% endblock %}

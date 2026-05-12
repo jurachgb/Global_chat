@@ -1,0 +1,35 @@
+{% extends "info.html" %}
+{% block content %}
+<a class="btn botão-voltar"  href="/index" role="button">Back</a>
+<div class="login-container">
+    <form action="/edit/{{ session['user_id'] }}" method="POST">
+        <div class="card shadow" style="width: 25rem;">
+            <div class="card-body" id="cardlogin">
+                <h5 class="card-title text-center mb-4">Edit your profile</h5>
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" name="user" placeholder="name" autocomplete="off" value="{{ user[0] }}">
+                    <label>Your name</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="password" minlength="6" maxlength="8" class="form-control" name="password" placeholder="Password">
+                    <label>New password</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="password" minlength="6" maxlength="8" class="form-control" name="repass" placeholder="Confirm password">
+                    <label>Confirm new password</label>
+                </div>
+                <p class="text-muted small">Confirm your atual password to update</p>
+                <div class="form-floating mb-3">
+                    <input type="password" minlength="6" maxlength="8" class="form-control" name="confirmation" placeholder="Password">
+                    <label>Current password</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Update</button>
+            </div>
+        </div>
+        {% if erro %}
+            <p style="color: red;">{{ erro }}</p>
+        {% endif %}
+    </form>
+    
+</div>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "info.html" %}
+{% block content %}
+<a class="btn botão-voltar"  href="/" role="button">Back</a>
+<div class="login-container">
+    <form action="/cadastro" method="POST">
+        <div class="card shadow-card" style="width: 25rem;">
+            <div class="card-body" id="cardlogin">
+                <h5 class="card-title text-center mb-4">Good to see you here</h5>
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" name="user" placeholder="name" autocomplete="off">
+                    <label>Your name</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="text" class="form-control" name="email" placeholder="email" autocomplete="off">
+                    <label>Email</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="password" minlength="6" maxlength="8" class="form-control" name="password" placeholder="Password">
+                    <label>Password</label>
+                </div>
+                <div class="form-floating mb-3">
+                    <input type="password" minlength="6" maxlength="8" class="form-control" name="repass" placeholder="Confirm password">
+                    <label>Confirm password</label>
+                </div>
+                <button type="submit" class="btn btn-primary w-100">Register</button>
+            </div>
+        </div>
+        {% if erro %}
+            <p style="color: red;">{{ erro }}</p>
+        {% endif %}
+    </form>
+    
+</div>
+{% endblock %}

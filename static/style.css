@@ -1,0 +1,103 @@
+.title-home{
+    color: yellow;
+}
+.lista{
+    margin-top: 30px;
+}
+
+.login-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 200px);
+    padding: 20px;
+    
+}
+
+.shadow-card {
+    border-radius: 10px;
+    border: none;
+}
+
+.card-body{
+    background-color:rgb(146, 146, 146);
+}
+
+#botão{
+    background-color: rgb(11, 124, 230);
+    max-width: 100px;
+}
+#text{
+    min-width: 300px;
+}
+
+.botão-voltar{
+    background-color:#0D6EFD;
+}
+
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: 80vh;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+}
+
+.message {
+    max-width: 60%;
+}
+
+.message.sent {
+    align-self: flex-end;
+}
+
+.message.received {
+    align-self: flex-start;
+}
+
+.message-bubble {
+    padding: 0.5rem 1rem;
+    border-radius: 1rem;
+}
+
+.message.sent .message-bubble {
+    background-color: #f5a623;
+    color: black;
+}
+
+.message.received .message-bubble {
+    background-color: #333;
+    color: white;
+}
+
+.message-name, .message-info {
+    font-size: 0.75rem;
+    color: #aaa;
+}
+
+.chat-form {
+    display: flex;
+    gap: 0.5rem;
+    padding: 1rem;
+}
+
+.chat-input {
+    flex: 1;
+    border-radius: 2rem;
+    background-color: #333;
+    color: white;
+}
+
+.chat-send {
+    border-radius: 2rem;   
+    background-color: #f5a623;
+    font-weight: bold;
+    cursor: pointer;
+}

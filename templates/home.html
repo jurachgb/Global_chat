@@ -1,0 +1,43 @@
+{% extends "layout.html" %}
+
+
+{% block content %}
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+    <div class="container-fluid">
+    <a class="navbar-brand">CRUD</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/login">LOGIN</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="/cadastro">CADASTRO</a>
+        </li>
+        
+        
+      </ul>
+      
+    </div>
+  </div>
+</nav>
+
+<div class="text-center mt-5">
+    <h1 class="title-home">WELCOME TO CRUD!</h1>
+    <h3 class="title-home mt-4">Functions:</h3>
+    <ul class="list-unstyled mt-3 title-home">
+    <h5>
+        <li class="lista">• Create account</li>
+        <li class="lista">• Log in</li>
+        <li class="lista">• Add a message</li>
+        <li class="lista">• See all the usernames</li>
+        <li class="lista">• Edit your profile</li>
+        <li class="lista">• Log out</li>
+        <li class="lista">• Delete account</li>
+    </h5>   
+    </ul>
+    <p class="mt-5" style="color: orange;">Created by <a href="https://github.com/jurachgb">jurachgb</a></p>
+</div>
+{% endblock %}
